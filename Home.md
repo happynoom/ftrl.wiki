@@ -1,0 +1,1 @@
+ftrl is a Java version of Follow-the-Regularized-Leader algorithm published in paper "Follow-the-Regularized-Leader and Mirror Descent: Equivalence Theorems and L1 Regularization". It can be used for classification problems with online convex optimization.
